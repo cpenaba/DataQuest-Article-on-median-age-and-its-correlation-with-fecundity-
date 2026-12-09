@@ -1,0 +1,375 @@
+% =============================================================================
+% Fragments for the article (Medium variant only; no OtherVariants needed).
+% Requires: amsmath, booktabs. Check section numbers and the "hypothesis" env.
+% Every number below comes from resultados_bayes/ (seed 2026).
+% LABELS NEEDED in the article: \label{eq:beta} on Equation (4) (beta regression)
+%   and \label{eq:conj} on the conjugate model, Equations (13)-(14). References
+%   below use \eqref so they renumber automatically; if a label is missing,
+%   Overleaf prints "(??)".
+% HYPOTHESIS NUMBERING: the ML fragment (seccion_fecundidad_migracion_ML.tex)
+%   also starts at H8. Keep the four Bayesian hypotheses below as H8-H11 and move
+%   the ML ones to an appendix (renumber there as HA1-HA2).
+%   - Replace Section 4.11 (Bayesian complement) by Sec. 4.11 below.
+%   - Section 4.10 (scenario range, zero-migration counterfactual) and item (iii)
+%     of the old 4.11 need OtherVariants: delete them from Methods, the
+%     abstract, the introduction and Table 2.
+%   - Results go in Section 5; limitations in Section 6; references at the end.
+% =============================================================================
+
+% ---------------------------- Section 3.7: hypotheses -------------------------
+\begin{hypothesis}[Fertility timing]
+Relative dispersion of fertility peaks later than absolute dispersion, and
+absolute beta convergence in the historical period is a scale effect that
+disappears when fertility is measured in logarithms.
+\end{hypothesis}
+
+\begin{hypothesis}[Predictive calibration]
+A Bayesian hierarchical model with partial pooling across subregions forecasts
+five-year changes in fertility better, in the sense of the CRPS, than random
+walks, and its 80\% intervals have close to nominal coverage.
+\end{hypothesis}
+
+\begin{hypothesis}[Fertility floor]
+The expected five-year change in fertility changes sign at a floor that varies
+across subregions; the UN medium variant, which converges to about 1.7 children
+per woman, lies inside the predictive distribution of a model fitted only to
+the estimates up to 2023.
+\end{hypothesis}
+
+\begin{hypothesis}[Heavy-tailed migration]
+Net migration rates are better described with Student-$t$ than with normal
+errors, and the gain is concentrated in countries with volatile migration.
+\end{hypothesis}
+
+% ------------------------- Section 4.11: Bayesian methods ---------------------
+\subsection{Bayesian methods}
+\label{sec:bayes}
+
+\paragraph{Data and grid.}
+Only the Medium variant is used. Estimates cover 1950--2023 and the UN medium
+projection 2024--2100. For modelling, each country is observed on a five-year
+grid $t_k\in\{1953,1958,\dots,2023\}$ ($K=15$ points); the projection grid
+continues $2028,\dots,2098$. The analysis sample is the 200 countries with at
+least 100\,000 inhabitants in 2023. Projections are never used for fitting.
+
+\paragraph{(i) Absolute and relative beta convergence, and Bayesian bootstrap.}
+For fertility $F_{c,t}$ (TFR) we fit Equation~\eqref{eq:beta} twice: for
+$F$ (absolute scale) and for $\log F$ (relative scale). The reference analysis
+uses the normal--inverse-gamma model of Equation~\eqref{eq:conj} in the limit of
+a flat prior on the intercept and slope, so that the marginal posterior of the
+slope is a Student-$t$ distribution centred on the least-squares estimate. As a
+sensitivity analysis we use a prior $\beta\sim\mathcal N(0,\tau^2)$, independent
+of $\sigma^2$, with $\tau\in\{0.001,0.005,0.02\}$ (in units of the dependent
+variable per unit of $x$), sampled with a two-block Gibbs sampler. We report the
+posterior mean, the 95\% credible interval and $P(\beta<0\mid\text{data})$
+for fixed periods and, for the reference prior, for 25-year rolling windows. The posterior of $\sigma_t$
+and of the year of its maximum $t^\star$ comes from the Bayesian bootstrap of
+Rubin \cite{rubin1981} ($B=2000$ Dirichlet weights over countries), again on
+both scales.
+
+\paragraph{(ii) Hierarchical model of five-year fertility changes.}
+Let $x_{c,k}=\log F_{c,t_k}$ and $\Delta_{c,k}=x_{c,k+1}-x_{c,k}$. Then
+\begin{equation}
+\Delta_{c,k}= \beta_0+\beta_1\tilde x_{c,k}+\varphi\,\Delta_{c,k-1}
+ +\sum_{j=1}^{4} h_j\,(x_{c,k}-\kappa_j)_+
+ +a_{s(c)}+b_{s(c)}\tilde x_{c,k}+g_c+u_{r(c),k}+\varepsilon_{c,k},
+\label{eq:fert}
+\end{equation}
+with $\tilde x$ the centred and range-clipped level, knots
+$\kappa=\log(1.5,2.1,3.0,4.5)$, and
+$\varepsilon_{c,k}\sim\mathcal N(0,\sigma^2_{G(x_{c,k})})$ where $G$ indexes three
+phases of the transition ($F\ge4$, $2.1\le F<4$, $F<2.1$). The random effects are
+\begin{equation}
+a_s\sim\mathcal N(0,\tau_a^2),\quad b_s\sim\mathcal N(0,\tau_b^2),\quad
+g_c\sim\mathcal N(0,\tau_g^2),\quad h_j\sim\mathcal N(0,\tau_h^2),\quad
+u_{r,k}\sim\mathcal N(0,\tau_u^2),
+\end{equation}
+for 22 subregions $s$, 200 countries $c$ and six regions $r$. Fixed effects have
+$\mathcal N(0,10^2)$ priors, $\tau^2\sim\mathrm{IG}(2,0.002)$ and
+$\sigma^2_g\sim\mathrm{IG}(2,0.01)$. The posterior is sampled with a Gibbs
+sampler written for this paper (two chains, 1600 iterations, 600 burn-in,
+thinning 2; validated on synthetic data) \cite{gelman2013}. Partial pooling
+across subregions and the country-level drift $g_c$ replace the hierarchical
+model with region-specific means for the transition time $\tau_c$ of the
+previous draft, which is deleted. Three extensions are compared: no shocks
+($u\equiv0$), regional shocks $u_{r,k}$, and a global period shock $v_k$ added to
+the regional ones, with or without the lagged world-average change
+$\bar\Delta_{k-1}$ as a covariate (``global momentum'').
+The predictive distribution is simulated forward from the last observed point,
+drawing future $\varepsilon$ and shocks from their posteriors, so that regional
+errors are correlated across countries.
+
+\paragraph{(iii) Retrospective validation.}
+For origins 1993, 2003, 2013 and 2018 the model uses only data up to the origin
+and forecasts every later grid point up to 2023. Benchmarks are a random walk in
+$\log F$ with no drift and with country drift (mean of the last four five-year
+changes), both with phase-specific standard deviations estimated before the
+origin. Scores are the mean absolute error of the predictive median, the
+continuous ranked probability score (CRPS) \cite{gneiting2007}, the empirical
+coverage of the 80\% and 95\% intervals, and the coverage of 90\% intervals for
+population-weighted regional and world fertility (weights fixed at the origin).
+Horizons of 25 and 30 years come from the 1993 origin only, those of 15 and 20
+years from 1993 and 2003, that of 10 years from three origins. Because WPP~2024
+revises past estimates with later information, this is a pseudo-real-time
+evaluation, not a real one.
+
+\paragraph{(iv) Audit of the UN medium variant and the fertility floor.}
+The model is fitted to all estimates up to 2023 and its predictive distribution
+for 2028--2098 is simulated. For each country and year we compute the
+probability integral transform $\mathrm{PIT}=P(F^{\text{pred}}<F^{\text{UN}})$ of the
+UN medium value. The floor of subregion $s$ is the lowest level at which the
+posterior mean change in Equation~\eqref{eq:fert}, without shocks or country
+drift, goes from positive to non-positive as $F$ increases; we report the
+fraction of posterior draws in which such a point exists and the quantiles of
+its location among those draws.
+
+\paragraph{(v) Net migration with shocks.}
+Let $m_{c,k}$ be the mean net migration rate (per 1\,000) over the five years
+ending at $t_k$. Then
+\begin{equation}
+m_{c,k}=\beta_0+\rho\,m_{c,k-1}+a_c+u_{r(c),k}+\varepsilon_{c,k},\qquad
+\varepsilon_{c,k}\sim\sqrt{\sigma^2_{V(c)}/w_{c,k}}\;\mathcal N(0,1),
+\end{equation}
+where $V(c)$ is the tercile of the country's volatility before the origin and
+either $w\equiv1$ (normal) or $w_{c,k}\sim\mathrm{Gamma}(\nu/2,\nu/2)$
+(Student-$t$ with $\nu=4$). The posterior means of $w_{c,k}$ identify shocks.
+The validation design is that of (iii), with a random walk and the country mean
+as benchmarks.
+
+% ------------------------------- Section 5: results --------------------------
+\subsection{Fertility: absolute versus relative convergence and timing}
+Between 1950 and 1990 the absolute slope is negative
+($\hat\beta=-0.0039$, 95\% CI $[-0.0067,-0.0010]$, $P(\beta<0)=0.996$) while the
+cross-country standard deviation of fertility rose from 1.61 to 1.89. On the
+relative scale the interval includes zero
+($\hat\beta=+0.0023$, $[-0.0009,+0.0055]$): the posterior probability of a
+positive slope is 0.92, but the evidence is not conclusive, and with the most
+informative prior ($\tau=0.001$) $P(\beta<0)$ is 0.22 (Table~\ref{tab:beta}).
+From 1990 to 2023 both slopes are clearly negative (absolute $-0.0133$; relative
+$-0.0063$, $[-0.0084,-0.0042]$). The same holds for the UN projection 2023--2100
+(absolute $-0.0109$, relative $-0.0097$), which reflects the assumption of
+convergence in the medium variant and not an observation. These results are
+consistent with Proposition~1: a negative absolute beta can coexist with rising
+dispersion, and part of the absolute convergence is mechanical because fertility
+has a floor, so countries that start high must fall more.
+
+The Bayesian bootstrap places the maximum of the absolute standard deviation in
+1978 (90\% interval 1978--1981) and that of the standard deviation of $\log F$ in
+1998 (1983--2001); $P(\sigma^{\log}_{2023}<\sigma^{\log}_{1990})=0.96$ but
+$P(\sigma^{\log}_{2023}<\sigma^{\log}_{1950})=0.00$. In relative terms the world
+is therefore still more dispersed than in 1950. Median first years below
+replacement (2.1) are 1973 in Europe, 2014 in Asia, 2015.5 in Latin America and
+the Caribbean, 2054.5 in Oceania and 2077 in Africa; of the 200 countries,
+106 had crossed by 2023, 81 cross only in the projection and 13 never do before
+2100.
+
+% Table: convergence
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{llrrr|rrr}
+\toprule
+ & & \multicolumn{3}{c|}{Flat prior (reference)} & \multicolumn{3}{c}{$P(\beta<0)$ with $\mathcal N(0,\tau^2)$}\\
+Period & Scale & $\hat\beta$ & 95\% CI & $P(\beta<0)$ & $\tau=.001$ & $\tau=.005$ & $\tau=.02$\\
+\midrule
+1950--1990 & absolute & $-0.0039$ & $[-0.0067,-0.0010]$ & 0.996 & 0.93 & 0.997 & 0.998\\
+1950--1990 & relative & $+0.0023$ & $[-0.0009,+0.0055]$ & 0.08 & 0.22 & 0.08 & 0.07\\
+1950--2023 & absolute & $-0.0085$ & $[-0.0097,-0.0072]$ & $>0.999$ & $>0.999$ & $>0.999$ & $>0.999$\\
+1950--2023 & relative & $-0.0041$ & $[-0.0063,-0.0020]$ & $>0.999$ & 0.995 & $>0.999$ & $>0.999$\\
+1990--2023 & absolute & $-0.0133$ & $[-0.0147,-0.0119]$ & $>0.999$ & $>0.999$ & $>0.999$ & $>0.999$\\
+1990--2023 & relative & $-0.0063$ & $[-0.0084,-0.0042]$ & $>0.999$ & $>0.999$ & $>0.999$ & $>0.999$\\
+2023--2100 (UN medium) & absolute & $-0.0109$ & $[-0.0110,-0.0107]$ & $>0.999$ & $>0.999$ & $>0.999$ & $>0.999$\\
+2023--2100 (UN medium) & relative & $-0.0097$ & $[-0.0098,-0.0096]$ & $>0.999$ & $>0.999$ & $>0.999$ & $>0.999$\\
+\bottomrule
+\end{tabular}
+\caption{Bayesian beta convergence of fertility, 200 countries, unweighted
+(slope per year). The flat-prior posterior equals the least-squares estimate; the
+last three columns use a prior with standard deviation $\tau$ on the slope,
+independent of $\sigma^2$.}
+\label{tab:beta}
+\end{table}
+
+\subsection{Predictive performance of the hierarchical model}
+Table~\ref{tab:cv} shows that every Bayesian variant has a lower CRPS, and a
+lower mean absolute error, than both random walks at every horizon; at 20 years
+the CRPS of the base model is 0.298
+against 0.427 for the random walk with drift and 0.603 for the driftless walk.
+Adding regional or global shocks and global momentum did \emph{not} improve the
+CRPS (e.g.\ 0.314 and 0.335 at 20 years for the global-shock variants), so the
+base model without period shocks is retained. At the country level its 80\%
+intervals cover 0.86 (5 years), 0.86 (10), 0.89 (20) and 0.81 (30) of the
+observed values.
+
+The forecasts are, however, biased towards fertility that is too high, and the
+bias grows with the horizon: the mean of (predictive median $-$ estimate) is
+$+0.04$, $+0.07$, $+0.08$ and $+0.32$ children per woman at 5, 10, 20 and 30
+years. The world population-weighted fertility fell faster than the history
+before each origin implied (for the 2013 origin, 2.09 observed in 2023 against a
+predictive median of 2.33 for the base model, 90\% interval 2.19--2.50, and 2.40
+for the variant with regional shocks). Consequently the 90\% intervals of the
+world aggregate contained the estimate in 9 of 13 origin--horizon combinations
+(0.69), and those of regional aggregates in 66 of 78 (0.85); the corresponding
+figures for the global-momentum variant are 0.77 and 0.89. The combinations
+overlap and are not independent, so these proportions are descriptive.
+
+The advantage of the Bayesian model is therefore limited to accuracy (CRPS and
+absolute error) and to country-level interval coverage. The random walk with
+country drift is less biased (mean signed error $+0.01$ against $+0.08$ children
+per woman at 20 years) and its 90\% intervals for the world aggregate contain the
+estimate more often (11 of 13 combinations, 0.85, against 0.69), although it
+covers only 0.64 of country-level observations with its 80\% intervals at 20
+years against 0.89 for the base model and has a higher CRPS.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lrrrr|rrrr}
+\toprule
+ & \multicolumn{4}{c|}{CRPS} & \multicolumn{4}{c}{80\% coverage}\\
+Model & 5y & 10y & 20y & 30y & 5y & 10y & 20y & 30y\\
+\midrule
+Bayesian, no shocks (base) & 0.121 & 0.203 & 0.298 & 0.416 & 0.86 & 0.86 & 0.89 & 0.81\\
+Bayesian, regional shocks & 0.125 & 0.210 & 0.307 & 0.437 & 0.84 & 0.81 & 0.81 & 0.66\\
+Bayesian, global shocks & 0.126 & 0.214 & 0.314 & 0.459 & 0.85 & 0.83 & 0.82 & 0.68\\
+Bayesian, global shocks + momentum & 0.124 & 0.215 & 0.335 & 0.466 & 0.86 & 0.83 & 0.83 & 0.74\\
+Random walk with country drift & 0.144 & 0.244 & 0.427 & 0.604 & 0.85 & 0.78 & 0.64 & 0.54\\
+Random walk, no drift & 0.189 & 0.348 & 0.603 & 0.976 & 0.77 & 0.65 & 0.55 & 0.40\\
+\bottomrule
+\end{tabular}
+\caption{Retrospective validation of TFR forecasts (children per woman),
+averaged over countries and origins. Horizons of 30 years come from the 1993
+origin only.}
+\label{tab:cv}
+\end{table}
+
+\subsection{The UN medium variant and the fertility floor}
+For the base model fitted to estimates up to 2023, the median world
+fertility in 2098 is 1.71, against 1.67 in the UN medium variant
+($\mathrm{PIT}=0.38$); the UN value is inside the 80\% predictive interval of the
+world aggregate in every year. Both figures are population-weighted means of the
+200 countries with \emph{fixed 2023 weights}; with the UN projected populations
+of 2098 as weights, the UN medium value is 1.80 (the World row published by the
+UN, which includes all locations, gives 1.85). At the country level the UN
+medium value lies inside the 80\% interval in 198 of 200 countries in 2098; the
+exceptions are the Central African Republic (UN 2.05, predictive median 4.02)
+and Mongolia (UN 1.80, median 1.23). For countries with 2023 fertility of 2.1 or
+more, the UN median in 2098 (1.91) is below the model median (2.04), i.e.\ the
+UN assumes faster convergence at high fertility than the history suggests, but
+the difference is small relative to the predictive spread. These intervals are
+wide for high-fertility countries (they reach the clipping bound of nine
+children), so the audit has low power; it shows that the UN central path is
+\emph{compatible} with an agnostic model, not that it is correct.
+
+The pooled floor is 1.67 children per woman (80\% credible interval
+1.50--1.82), and it is stable to the number and position of the knots (1.63--1.70
+across five alternatives). Subregional floors differ (Table~\ref{tab:floor}):
+Eastern Asia 1.14 (1.00--1.26) and Southern Europe 1.42 (1.32--1.56) are well
+below South America 1.71 and Western Asia 1.66. In subregions that have not
+yet experienced low fertility the data are silent: a floor exists in only 20\%
+of draws for Middle Africa and 41\% for Central Asia, which should not be read as
+``no floor''. As a sensitivity analysis, the global-momentum variant, which
+performed worse in the validation, projects a world fertility of 2.32 in 2098
+($\mathrm{PIT}=0.02$) and would reject the UN path; the conclusion that the UN
+medium variant is plausible therefore depends on the model.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lrr}
+\toprule
+Subregion & Floor (median, 80\% CI) & Draws with a floor\\
+\midrule
+Pooled effect & 1.67 (1.50--1.82) & 1.00\\
+Eastern Asia & 1.14 (1.00--1.26) & 0.99\\
+Southern Europe & 1.42 (1.32--1.56) & 1.00\\
+Western Europe & 1.45 (1.33--1.59) & 1.00\\
+South-Eastern Asia & 1.48 (1.33--1.72) & 1.00\\
+Northern America & 1.49 (1.29--1.76) & 1.00\\
+Eastern Europe & 1.50 (1.41--1.64) & 1.00\\
+Western Asia & 1.66 (1.47--1.88) & 1.00\\
+South America & 1.71 (1.46--1.94) & 0.99\\
+Central Asia & 1.93 (1.70--2.07) & 0.41\\
+Middle Africa & 1.94 (1.58--2.07) & 0.20\\
+\bottomrule
+\end{tabular}
+\caption{Posterior of the fertility floor (children per woman) for selected
+subregions; the last column is the share of posterior draws in which the
+expected change changes sign.}
+\label{tab:floor}
+\end{table}
+
+\subsection{Net migration with shocks}
+The autoregressive coefficient of the five-year mean migration rate is 0.66--0.72
+with normal errors and 0.76--0.77 with $t_4$ errors, depending on the origin.
+Student-$t$ errors lower the CRPS at all horizons (3.18 against 3.32 at 5 years
+and 3.65 against 3.99 at 20 years). The improvement comes from the most volatile
+tercile of countries (CRPS 5.91 against 6.49; 80\% coverage 0.85 against 0.93 with
+nominal 0.80, i.e.\ normal errors over-cover); in the least volatile tercile a
+driftless random walk is as good (CRPS 2.03 against 2.04 for the $t$ model) and
+both Bayesian models under-cover (0.65--0.68). The observations with the lowest
+posterior weights (the 25 smallest are in the output file) are boom inflows into the United Arab
+Emirates (1969--1973) and Qatar (2004--2008), followed by Kuwait 1989--1993 (mean rate $-69$ per
+1\,000), Macao and Hong Kong between the 1960s and 1973, Afghanistan 1979--1983 ($-71$), Liberia
+1989--1993 and 1994--1998, and Oman 2009--2013: some are consistent with the Gulf War and civil
+wars, others with labour-migration booms or political changes. These are estimates produced by the UN
+models and not direct observations.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{CRPS} & \multicolumn{3}{c}{80\% coverage}\\
+Model & 5y & 10y & 20y & 5y & 10y & 20y\\
+\midrule
+Bayesian, $t_4$ errors & 3.18 & 3.63 & 3.65 & 0.74 & 0.76 & 0.80\\
+Bayesian, normal errors & 3.32 & 3.80 & 3.99 & 0.80 & 0.80 & 0.82\\
+Country mean & 3.84 & 3.84 & 4.05 & 0.72 & 0.71 & 0.68\\
+Random walk & 3.65 & 4.65 & 5.41 & 0.82 & 0.83 & 0.88\\
+\bottomrule
+\end{tabular}
+\caption{Retrospective validation of the five-year mean net migration rate (per
+1\,000), averaged over countries and origins 1993, 2003, 2013 and 2018.}
+\label{tab:mig}
+\end{table}
+
+% ----------------------------- Section 6: limitations ------------------------
+% Add as \item entries.
+\item \textbf{Estimates are model outputs.} The 1950--2023 values are
+UN estimates revised with later information; validation against them is
+pseudo-real-time and likely flatters the models, and migration estimates in
+particular rest on assumptions in many countries.
+\item \textbf{Circularity of the audit.} The UN medium variant is the mean of
+the UN's own Bayesian projections. Compatibility with an agnostic model fitted
+to the UN's own estimates is not independent confirmation.
+\item \textbf{Systematic bias.} All models fitted to the past predicted fertility
+that was too high at long horizons; the intervals of the world aggregate were too
+narrow. A random walk with country drift had lower bias and better coverage of the
+world aggregate, so the Bayesian advantage is not uniform across scores. A model that anticipates acceleration in the decline of fertility, or
+uses covariates absent from the file, is left for further work.
+\item \textbf{Extrapolation.} Few countries have experienced fertility below 1.5
+for long, so floors in subregions without such history are not identified, and
+subregional floors depend on partial pooling and on the functional form.
+\item \textbf{Prior and sampler.} Forecast scores were insensitive to the prior
+scales of the variance components (CRPS differences below 5\%) and the floor to
+the number and position of the knots. The beta conclusions are insensitive to
+the prior unless it is very informative ($\tau=0.001$, smaller than most
+slopes), and the conclusion that relative convergence before 1990 is not
+established holds under every prior tried. The sampler is custom code, but
+the sampler is custom code and the diagnostics are limited to the split
+$\hat R$ ($\le1.024$ in all fits) and to synthetic-data recovery.
+
+% ---------------------------------- References -------------------------------
+% (Existing entries [8] Gelman et al. 2013 and [24] Rubin 1981 are reused; the
+% keys below are new or need to be matched with your .bib file.)
+\bibitem{gneiting2007} Gneiting, T. and Raftery, A. E. (2007). Strictly proper
+scoring rules, prediction, and estimation. \emph{Journal of the American
+Statistical Association}, 102, 359--378.
+\bibitem{liu2020} Liu, P. and Raftery, A. E. (2020). Accounting for uncertainty
+about past values in probabilistic projections of the total fertility rate for
+most countries. \emph{Annals of Applied Statistics}, 14. % VERIFY volume/pages
+\bibitem{raftery2014} Raftery, A. E., Alkema, L. and Gerland, P. (2014). Bayesian
+population projections for the United Nations. \emph{Statistical Science}, 29.
+% VERIFY volume/pages
+\bibitem{welch2024} Welch, N. G., \v{S}ev\v{c}\'{\i}kov\'a, H. and Raftery, A. E.
+(2024). Bringing age back in: accounting for population age distribution in
+forecasting migration. arXiv:2403.05566.
+\bibitem{ciganda2026} Ciganda, D., Morini, F., Piriz, F., Schubert, H.-A.,
+Basellini, U. and Myrskyl\"a, M. (2026). Anticipating continued global fertility
+decline via neural forecasting. arXiv:2605.23858.

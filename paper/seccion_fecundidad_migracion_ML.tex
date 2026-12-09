@@ -1,0 +1,91 @@
+% Fragments to paste into the article. Needs amsmath. Check section numbers.
+
+% ---------- Section 3.7: additional hypotheses ----------
+% (Assumes the existing "hypothesis" environment.)
+\begin{hypothesis}[Predictive content of fertility and migration]
+Adding fertility and net migration to past median age reduces the
+out-of-sample error of five-year-ahead changes in median age.
+\end{hypothesis}
+
+\begin{hypothesis}[Unequal predictability]
+Relative to a no-change benchmark, five-year changes in total fertility are
+more predictable than changes in net migration rates.
+\end{hypothesis}
+
+% ---------- Section 4: new subsection ----------
+\subsection{Machine learning for fertility and migration}
+\label{sec:ml}
+
+\paragraph{Data and targets.}
+Only estimates ($t \le 2023$) for the 200 countries of the analysis sample are
+used, because projected values are outputs of the UN models. With horizon
+$h=5$ and $\bar m_{c,t}=\tfrac15\sum_{s=0}^{4}\mathrm{CNMR}_{c,t-s}$, the targets
+are
+\begin{equation}
+ \Delta M_{c,t}=M_{c,t+h}-M_{c,t},\qquad
+ \Delta F_{c,t}=\mathrm{TFR}_{c,t+h}-\mathrm{TFR}_{c,t},\qquad
+ \Delta m_{c,t}=\bar m_{c,t+h}-\bar m_{c,t}.
+\end{equation}
+Predictors use information dated $t$ or earlier: TFR, median age, life
+expectancy at birth and their five-year changes, the current, mean and standard
+deviation of the net migration rate, infant mortality and mean age at
+childbearing. Population totals and accounting components of the targets are
+not used.
+
+\paragraph{Models and benchmarks.}
+We compare ridge regression \cite{hoerl1970}, random forests
+\cite{breiman2001} and gradient boosting \cite{friedman2001} with two
+benchmarks: no change, and (for fertility and median age) repetition of the
+previous five-year change. Hyperparameters are fixed in advance.
+
+\paragraph{Temporal validation.}
+Random splits would place neighbouring years of one country in both training
+and evaluation sets. We therefore train on observations whose target year is at
+most 2004 and select the model on forecast origins 2004--2009. The selected
+model is refitted on target years up to 2014 and evaluated once on origins
+2014--2018 (target years 2019--2023). The metric is the mean absolute error
+(MAE).
+
+\paragraph{Added value over median age.}
+To address H8, two models for $\Delta M_{c,t}$ are compared: one using only
+$M_{c,t}$ and its past change, and one adding fertility and migration
+variables. The difference in test MAE is summarised with a percentile interval
+from 5{,}000 resamples of countries.
+
+\paragraph{Interpretation.}
+Permutation importance \cite{breiman2001}, computed on the validation set,
+describes which predictors the model relies on; it is not a causal effect, and
+correlated predictors share importance.
+
+\paragraph{Trajectory groups.}
+Countries are also clustered on five-year-period means of TFR and CNMR for
+1950--2023 (the last period covers 2015--2023). CNMR values are clipped at the
+1st and 99th percentiles and each variable is standardised with one mean and
+standard deviation across periods. Ward clustering with $K\in\{3,\dots,6\}$ is
+selected by silhouette width and compared with $k$-means through the adjusted
+Rand index.
+
+% ---------- Section 5: preliminary descriptive result ----------
+\subsection{Births, 1950--2023 (preliminary)}
+In the WPP 2024 supplementary file (236 countries or areas, without the
+100{,}000-inhabitant filter), total births rose from 91.8 million in 1950 to a
+historical maximum of 146.1 million in 2012 and fell to 132.1 million in 2023,
+8.9\% below the 2013 level. Births in 2023 were lower than in 2013 in 155 of the
+236 locations, and in 133 the 1950--2023 maximum occurred before 2000. These are
+counts, which depend on population size and age structure; they are not
+fertility rates.
+
+% ---------- Section 6: additional limitations ----------
+% Add as \item entries.
+\item \textbf{Retrospective estimates.} WPP estimates are modelled and revised
+using information from the whole series. Out-of-sample errors therefore
+probably overstate the accuracy attainable in real-time forecasting.
+\item \textbf{Test period.} Target years 2019--2023 include the COVID-19
+pandemic and other shocks, so test errors may not represent ordinary periods.
+\item \textbf{Net migration.} It is a balance of inflows and outflows; it
+identifies neither origins, destinations nor causes.
+
+% ---------- References ----------
+\bibitem{breiman2001} Breiman, L. (2001). Random forests. \emph{Machine Learning}, 45, 5--32.
+\bibitem{friedman2001} Friedman, J. H. (2001). Greedy function approximation: a gradient boosting machine. \emph{Annals of Statistics}, 29, 1189--1232.
+\bibitem{hoerl1970} Hoerl, A. E. and Kennard, R. W. (1970). Ridge regression: biased estimation for nonorthogonal problems. \emph{Technometrics}, 12, 55--67.

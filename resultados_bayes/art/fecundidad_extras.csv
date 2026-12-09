@@ -1,0 +1,14 @@
+medida,valor
+Spearman cambio M 2023-2060 vs cambio TFR 1990-2023,-0.4368664216605415
+Spearman cambio M 2023-2060 vs cambio TFR 1950-2023,-0.5861591539788495
+"n con ambos años (TFR<2,1 y M>=30)",187.0
+"Spearman año TFR<2,1 vs año M>=30",0.962879533222019
+"(año M>=30) - (año TFR<2,1): p10, años",-18.0
+"(año M>=30) - (año TFR<2,1): p25, años",-9.0
+"(año M>=30) - (año TFR<2,1): p50, años",0.0
+"(año M>=30) - (año TFR<2,1): p75, años",9.5
+"(año M>=30) - (año TFR<2,1): p90, años",15.0
+Spearman M-e65 2023,0.8199324983124578
+Spearman M-e65 2060,0.7848289150337743
+Spearman M 2023 vs cambio M 2023-2060,-0.14298357458936475
+Spearman e65 2023 vs cambio e65 2023-2060,0.6897337433435837

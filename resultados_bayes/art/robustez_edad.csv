@@ -1,0 +1,5 @@
+chequeo,pico,razon_2100_2023,razon_pico_1950,pico_q05,pico_q95,razon_min,razon_max
+Base (200 países),2041.0,0.8220814578266648,2.2174449434683643,,,,
+Bootstrap clásico 500: mediana (q05-q95) del pico,2041.0,,,2038.0,2043.0,,
+Dejar un país fuera: pico mín-máx,2040.0,,,,2041.0,0.8017768155359405,0.8294770019640167
+Sin GCC (n=194),2041.0,0.8022314936188675,2.227858782033875,,,,

@@ -1,0 +1,19 @@
+medida,valor
+Spearman M-TFR 1950,-0.7841268972200722
+Spearman M-TFR 1990,-0.942139053476337
+Spearman M-TFR 2023,-0.9068701019053792
+Spearman M-TFR 2060,-0.9430300330236155
+Spearman M-TFR 2100,-0.8678473470694311
+Spearman cambio M vs cambio TFR 1990-2023,0.26925523138078455
+Spearman cambio M 1990-2023 vs TFR 1990,-0.6111317782944575
+Spearman cambio M vs cambio TFR 2023-2100,-0.30811520288007205
+Spearman cambio M 2023-2100 vs TFR 2023,0.2755360950545252
+N inician <30,188.0
+N inician <30 y llegan a 40 antes de 2100,126.0
+N inician <30 y no llegan a 40,62.0
+tau mediana,32.0
+tau q25,25.0
+tau q75,40.75
+tau min,13.0
+tau max,61.0
+Spearman tau vs año en que llegan a 30,-0.01474089101816181

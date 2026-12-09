@@ -1,0 +1,401 @@
+pais,region,umbral,primer_anio,estado
+Afghanistan,Asia,2.1,2096.0,proyectado
+Albania,Europe,2.1,2002.0,ya
+Algeria,Africa,2.1,2043.0,proyectado
+Angola,Africa,2.1,,nunca
+Azerbaijan,Asia,2.1,1996.0,ya
+Argentina,Latin America and the Caribbean,2.1,2018.0,ya
+Australia,Oceania,2.1,1976.0,ya
+Austria,Europe,2.1,1950.0,ya
+Bahamas,Latin America and the Caribbean,2.1,2000.0,ya
+Bahrain,Asia,2.1,2009.0,ya
+Bangladesh,Asia,2.1,2026.0,proyectado
+Armenia,Asia,2.1,1994.0,ya
+Barbados,Latin America and the Caribbean,2.1,1978.0,ya
+Belgium,Europe,2.1,1972.0,ya
+Bhutan,Asia,2.1,2012.0,ya
+Bolivia (Plurinational State of),Latin America and the Caribbean,2.1,2047.0,proyectado
+Bosnia and Herzegovina,Europe,2.1,1978.0,ya
+Botswana,Africa,2.1,2049.0,proyectado
+Brazil,Latin America and the Caribbean,2.1,2002.0,ya
+Belize,Latin America and the Caribbean,2.1,2020.0,ya
+Solomon Islands,Oceania,2.1,2083.0,proyectado
+Brunei Darussalam,Asia,2.1,2005.0,ya
+Bulgaria,Europe,2.1,1965.0,ya
+Myanmar,Asia,2.1,2024.0,proyectado
+Burundi,Africa,2.1,2095.0,proyectado
+Belarus,Europe,2.1,1976.0,ya
+Cambodia,Asia,2.1,2045.0,proyectado
+Cameroon,Africa,2.1,2100.0,proyectado
+Canada,Northern America,2.1,1972.0,ya
+Cabo Verde,Africa,2.1,2013.0,ya
+Central African Republic,Africa,2.1,2094.0,proyectado
+Sri Lanka,Asia,2.1,2015.0,ya
+Chad,Africa,2.1,,nunca
+Chile,Latin America and the Caribbean,2.1,1999.0,ya
+China,Asia,2.1,1991.0,ya
+"China, Taiwan Province of China",Asia,2.1,1984.0,ya
+Colombia,Latin America and the Caribbean,2.1,2009.0,ya
+Comoros,Africa,2.1,2087.0,proyectado
+Mayotte,Africa,2.1,,nunca
+Congo,Africa,2.1,,nunca
+Democratic Republic of the Congo,Africa,2.1,,nunca
+Costa Rica,Latin America and the Caribbean,2.1,2003.0,ya
+Croatia,Europe,2.1,1968.0,ya
+Cuba,Latin America and the Caribbean,2.1,1978.0,ya
+Cyprus,Asia,2.1,1977.0,ya
+Czechia,Europe,2.1,1959.0,ya
+Benin,Africa,2.1,,nunca
+Denmark,Europe,2.1,1969.0,ya
+Dominican Republic,Latin America and the Caribbean,2.1,2030.0,proyectado
+Ecuador,Latin America and the Caribbean,2.1,2019.0,ya
+El Salvador,Latin America and the Caribbean,2.1,2015.0,ya
+Equatorial Guinea,Africa,2.1,2078.0,proyectado
+Ethiopia,Africa,2.1,2075.0,proyectado
+Eritrea,Africa,2.1,2080.0,proyectado
+Estonia,Europe,2.1,1956.0,ya
+Fiji,Oceania,2.1,2035.0,proyectado
+Finland,Europe,2.1,1969.0,ya
+France,Europe,2.1,1975.0,ya
+French Guiana,Latin America and the Caribbean,2.1,2087.0,proyectado
+French Polynesia,Oceania,2.1,2011.0,ya
+Djibouti,Africa,2.1,2047.0,proyectado
+Gabon,Africa,2.1,2084.0,proyectado
+Georgia,Asia,2.1,1992.0,ya
+Gambia,Africa,2.1,2065.0,proyectado
+State of Palestine,Asia,2.1,2064.0,proyectado
+Germany,Europe,2.1,1970.0,ya
+Ghana,Africa,2.1,2079.0,proyectado
+Kiribati,Oceania,2.1,2081.0,proyectado
+Greece,Europe,2.1,1982.0,ya
+Grenada,Latin America and the Caribbean,2.1,2009.0,ya
+Guadeloupe,Latin America and the Caribbean,2.1,2017.0,ya
+Guam,Oceania,2.1,2055.0,proyectado
+Guatemala,Latin America and the Caribbean,2.1,2032.0,proyectado
+Guinea,Africa,2.1,2088.0,proyectado
+Guyana,Latin America and the Caribbean,2.1,2040.0,proyectado
+Haiti,Latin America and the Caribbean,2.1,2047.0,proyectado
+Honduras,Latin America and the Caribbean,2.1,2043.0,proyectado
+"China, Hong Kong SAR",Asia,2.1,1980.0,ya
+Hungary,Europe,2.1,1959.0,ya
+Iceland,Europe,2.1,1984.0,ya
+India,Asia,2.1,2020.0,ya
+Indonesia,Asia,2.1,2025.0,proyectado
+Iran (Islamic Republic of),Asia,2.1,1999.0,ya
+Iraq,Asia,2.1,2075.0,proyectado
+Ireland,Europe,2.1,1989.0,ya
+Israel,Asia,2.1,2069.0,proyectado
+Italy,Europe,2.1,1976.0,ya
+Côte d'Ivoire,Africa,2.1,,nunca
+Jamaica,Latin America and the Caribbean,2.1,2006.0,ya
+Japan,Asia,2.1,1957.0,ya
+Kazakhstan,Asia,2.1,1996.0,ya
+Jordan,Asia,2.1,2044.0,proyectado
+Kenya,Africa,2.1,2066.0,proyectado
+Dem. People's Republic of Korea,Asia,2.1,1996.0,ya
+Republic of Korea,Asia,2.1,1984.0,ya
+Kosovo (under UNSC res. 1244),Europe,2.1,2011.0,ya
+Kuwait,Asia,2.1,2010.0,ya
+Kyrgyzstan,Asia,2.1,2061.0,proyectado
+Lao People's Democratic Republic,Asia,2.1,2035.0,proyectado
+Lebanon,Asia,2.1,2032.0,proyectado
+Lesotho,Africa,2.1,2054.0,proyectado
+Latvia,Europe,2.1,1950.0,ya
+Liberia,Africa,2.1,2084.0,proyectado
+Libya,Africa,2.1,2030.0,proyectado
+Lithuania,Europe,2.1,1978.0,ya
+Luxembourg,Europe,2.1,1950.0,ya
+"China, Macao SAR",Asia,2.1,1970.0,ya
+Madagascar,Africa,2.1,2096.0,proyectado
+Malawi,Africa,2.1,2081.0,proyectado
+Malaysia,Asia,2.1,2013.0,ya
+Maldives,Asia,2.1,2014.0,ya
+Mali,Africa,2.1,2099.0,proyectado
+Malta,Europe,2.1,1968.0,ya
+Martinique,Latin America and the Caribbean,2.1,1985.0,ya
+Mauritania,Africa,2.1,,nunca
+Mauritius,Africa,2.1,1985.0,ya
+Mexico,Latin America and the Caribbean,2.1,2016.0,ya
+Mongolia,Asia,2.1,2003.0,ya
+Republic of Moldova,Europe,2.1,1994.0,ya
+Montenegro,Europe,2.1,1986.0,ya
+Morocco,Africa,2.1,2030.0,proyectado
+Mozambique,Africa,2.1,2087.0,proyectado
+Oman,Asia,2.1,2037.0,proyectado
+Namibia,Africa,2.1,2074.0,proyectado
+Nepal,Asia,2.1,2019.0,ya
+Netherlands,Europe,2.1,1973.0,ya
+Curaçao,Latin America and the Caribbean,2.1,2004.0,ya
+Aruba,Latin America and the Caribbean,2.1,1998.0,ya
+New Caledonia,Oceania,2.1,2015.0,ya
+Vanuatu,Oceania,2.1,,nunca
+New Zealand,Oceania,2.1,1978.0,ya
+Nicaragua,Latin America and the Caribbean,2.1,2029.0,proyectado
+Niger,Africa,2.1,2091.0,proyectado
+Nigeria,Africa,2.1,2078.0,proyectado
+Norway,Europe,2.1,1975.0,ya
+Micronesia (Fed. States of),Oceania,2.1,2054.0,proyectado
+Pakistan,Asia,2.1,2079.0,proyectado
+Panama,Latin America and the Caribbean,2.1,2025.0,proyectado
+Papua New Guinea,Oceania,2.1,2070.0,proyectado
+Paraguay,Latin America and the Caribbean,2.1,2043.0,proyectado
+Peru,Latin America and the Caribbean,2.1,2019.0,ya
+Philippines,Asia,2.1,2020.0,ya
+Poland,Europe,2.1,1989.0,ya
+Portugal,Europe,2.1,1982.0,ya
+Guinea-Bissau,Africa,2.1,2079.0,proyectado
+Timor-Leste,Asia,2.1,2038.0,proyectado
+Puerto Rico,Latin America and the Caribbean,2.1,1998.0,ya
+Qatar,Asia,2.1,2011.0,ya
+Réunion,Africa,2.1,2027.0,proyectado
+Romania,Europe,2.1,1962.0,ya
+Russian Federation,Europe,2.1,1967.0,ya
+Rwanda,Africa,2.1,2077.0,proyectado
+Saint Lucia,Latin America and the Caribbean,2.1,2002.0,ya
+Saint Vincent and the Grenadines,Latin America and the Caribbean,2.1,2004.0,ya
+Sao Tome and Principe,Africa,2.1,2084.0,proyectado
+Saudi Arabia,Asia,2.1,2034.0,proyectado
+Senegal,Africa,2.1,2094.0,proyectado
+Serbia,Europe,2.1,1963.0,ya
+Seychelles,Africa,2.1,1998.0,ya
+Sierra Leone,Africa,2.1,2071.0,proyectado
+Singapore,Asia,2.1,1975.0,ya
+Slovakia,Europe,2.1,1989.0,ya
+Viet Nam,Asia,2.1,1998.0,ya
+Slovenia,Europe,2.1,1981.0,ya
+Somalia,Africa,2.1,,nunca
+South Africa,Africa,2.1,2031.0,proyectado
+Zimbabwe,Africa,2.1,2085.0,proyectado
+Spain,Europe,2.1,1981.0,ya
+South Sudan,Africa,2.1,2076.0,proyectado
+Sudan,Africa,2.1,,nunca
+Western Sahara,Africa,2.1,2028.0,proyectado
+Suriname,Latin America and the Caribbean,2.1,2031.0,proyectado
+Eswatini,Africa,2.1,2049.0,proyectado
+Sweden,Europe,2.1,1968.0,ya
+Switzerland,Europe,2.1,1971.0,ya
+Syrian Arab Republic,Asia,2.1,2047.0,proyectado
+Tajikistan,Asia,2.1,2068.0,proyectado
+Thailand,Asia,2.1,1990.0,ya
+Togo,Africa,2.1,,nunca
+Tonga,Oceania,2.1,2078.0,proyectado
+Trinidad and Tobago,Latin America and the Caribbean,2.1,1994.0,ya
+United Arab Emirates,Asia,2.1,2006.0,ya
+Tunisia,Africa,2.1,1999.0,ya
+Türkiye,Asia,2.1,2010.0,ya
+Turkmenistan,Asia,2.1,2053.0,proyectado
+Uganda,Africa,2.1,2076.0,proyectado
+Ukraine,Europe,2.1,1964.0,ya
+North Macedonia,Europe,2.1,1996.0,ya
+Egypt,Africa,2.1,2060.0,proyectado
+United Kingdom,Europe,2.1,1973.0,ya
+Jersey,Europe,2.1,1951.0,ya
+United Republic of Tanzania,Africa,2.1,,nunca
+United States of America,Northern America,2.1,1972.0,ya
+Burkina Faso,Africa,2.1,2080.0,proyectado
+Uruguay,Latin America and the Caribbean,2.1,2004.0,ya
+Uzbekistan,Asia,2.1,2079.0,proyectado
+Venezuela (Bolivarian Republic of),Latin America and the Caribbean,2.1,2022.0,ya
+Samoa,Oceania,2.1,2096.0,proyectado
+Yemen,Asia,2.1,2081.0,proyectado
+Zambia,Africa,2.1,2098.0,proyectado
+Afghanistan,Asia,1.5,,nunca
+Albania,Europe,1.5,2017.0,ya
+Algeria,Africa,1.5,,nunca
+Angola,Africa,1.5,,nunca
+Azerbaijan,Asia,1.5,,nunca
+Argentina,Latin America and the Caribbean,1.5,2022.0,ya
+Australia,Oceania,1.5,,nunca
+Austria,Europe,1.5,1985.0,ya
+Bahamas,Latin America and the Caribbean,1.5,2016.0,ya
+Bahrain,Asia,1.5,,nunca
+Bangladesh,Asia,1.5,,nunca
+Armenia,Asia,1.5,2000.0,ya
+Barbados,Latin America and the Caribbean,1.5,,nunca
+Belgium,Europe,1.5,2023.0,ya
+Bhutan,Asia,1.5,2019.0,ya
+Bolivia (Plurinational State of),Latin America and the Caribbean,1.5,,nunca
+Bosnia and Herzegovina,Europe,1.5,1999.0,ya
+Botswana,Africa,1.5,,nunca
+Brazil,Latin America and the Caribbean,1.5,,nunca
+Belize,Latin America and the Caribbean,1.5,,nunca
+Solomon Islands,Oceania,1.5,,nunca
+Brunei Darussalam,Asia,1.5,,nunca
+Bulgaria,Europe,1.5,1993.0,ya
+Myanmar,Asia,1.5,,nunca
+Burundi,Africa,1.5,,nunca
+Belarus,Europe,1.5,1994.0,ya
+Cambodia,Asia,1.5,,nunca
+Cameroon,Africa,1.5,,nunca
+Canada,Northern America,1.5,2019.0,ya
+Cabo Verde,Africa,1.5,2025.0,proyectado
+Central African Republic,Africa,1.5,,nunca
+Sri Lanka,Asia,1.5,,nunca
+Chad,Africa,1.5,,nunca
+Chile,Latin America and the Caribbean,1.5,2019.0,ya
+China,Asia,1.5,2019.0,ya
+"China, Taiwan Province of China",Asia,1.5,2000.0,ya
+Colombia,Latin America and the Caribbean,1.5,,nunca
+Comoros,Africa,1.5,,nunca
+Mayotte,Africa,1.5,,nunca
+Congo,Africa,1.5,,nunca
+Democratic Republic of the Congo,Africa,1.5,,nunca
+Costa Rica,Latin America and the Caribbean,1.5,2020.0,ya
+Croatia,Europe,1.5,1992.0,ya
+Cuba,Latin America and the Caribbean,1.5,1993.0,ya
+Cyprus,Asia,1.5,2002.0,ya
+Czechia,Europe,1.5,1994.0,ya
+Benin,Africa,1.5,,nunca
+Denmark,Europe,1.5,1981.0,ya
+Dominican Republic,Latin America and the Caribbean,1.5,,nunca
+Ecuador,Latin America and the Caribbean,1.5,,nunca
+El Salvador,Latin America and the Caribbean,1.5,,nunca
+Equatorial Guinea,Africa,1.5,,nunca
+Ethiopia,Africa,1.5,,nunca
+Eritrea,Africa,1.5,,nunca
+Estonia,Europe,1.5,1993.0,ya
+Fiji,Oceania,1.5,,nunca
+Finland,Europe,1.5,2017.0,ya
+France,Europe,1.5,,nunca
+French Guiana,Latin America and the Caribbean,1.5,,nunca
+French Polynesia,Oceania,1.5,2024.0,proyectado
+Djibouti,Africa,1.5,,nunca
+Gabon,Africa,1.5,,nunca
+Georgia,Asia,1.5,,nunca
+Gambia,Africa,1.5,,nunca
+State of Palestine,Asia,1.5,,nunca
+Germany,Europe,1.5,1975.0,ya
+Ghana,Africa,1.5,,nunca
+Kiribati,Oceania,1.5,,nunca
+Greece,Europe,1.5,1989.0,ya
+Grenada,Latin America and the Caribbean,1.5,2017.0,ya
+Guadeloupe,Latin America and the Caribbean,1.5,,nunca
+Guam,Oceania,1.5,,nunca
+Guatemala,Latin America and the Caribbean,1.5,,nunca
+Guinea,Africa,1.5,,nunca
+Guyana,Latin America and the Caribbean,1.5,,nunca
+Haiti,Latin America and the Caribbean,1.5,,nunca
+Honduras,Latin America and the Caribbean,1.5,,nunca
+"China, Hong Kong SAR",Asia,1.5,1986.0,ya
+Hungary,Europe,1.5,1996.0,ya
+Iceland,Europe,1.5,2026.0,proyectado
+India,Asia,1.5,,nunca
+Indonesia,Asia,1.5,,nunca
+Iran (Islamic Republic of),Asia,1.5,,nunca
+Iraq,Asia,1.5,,nunca
+Ireland,Europe,1.5,,nunca
+Israel,Asia,1.5,,nunca
+Italy,Europe,1.5,1984.0,ya
+Côte d'Ivoire,Africa,1.5,,nunca
+Jamaica,Latin America and the Caribbean,1.5,2016.0,ya
+Japan,Asia,1.5,1992.0,ya
+Kazakhstan,Asia,1.5,,nunca
+Jordan,Asia,1.5,,nunca
+Kenya,Africa,1.5,,nunca
+Dem. People's Republic of Korea,Asia,1.5,,nunca
+Republic of Korea,Asia,1.5,1998.0,ya
+Kosovo (under UNSC res. 1244),Europe,1.5,,nunca
+Kuwait,Asia,1.5,2025.0,proyectado
+Kyrgyzstan,Asia,1.5,,nunca
+Lao People's Democratic Republic,Asia,1.5,,nunca
+Lebanon,Asia,1.5,,nunca
+Lesotho,Africa,1.5,,nunca
+Latvia,Europe,1.5,1994.0,ya
+Liberia,Africa,1.5,,nunca
+Libya,Africa,1.5,,nunca
+Lithuania,Europe,1.5,1996.0,ya
+Luxembourg,Europe,1.5,1978.0,ya
+"China, Macao SAR",Asia,1.5,1976.0,ya
+Madagascar,Africa,1.5,,nunca
+Malawi,Africa,1.5,,nunca
+Malaysia,Asia,1.5,,nunca
+Maldives,Asia,1.5,,nunca
+Mali,Africa,1.5,,nunca
+Malta,Europe,1.5,2001.0,ya
+Martinique,Latin America and the Caribbean,1.5,,nunca
+Mauritania,Africa,1.5,,nunca
+Mauritius,Africa,1.5,2010.0,ya
+Mexico,Latin America and the Caribbean,1.5,,nunca
+Mongolia,Asia,1.5,,nunca
+Republic of Moldova,Europe,1.5,2000.0,ya
+Montenegro,Europe,1.5,,nunca
+Morocco,Africa,1.5,,nunca
+Mozambique,Africa,1.5,,nunca
+Oman,Asia,1.5,,nunca
+Namibia,Africa,1.5,,nunca
+Nepal,Asia,1.5,,nunca
+Netherlands,Europe,1.5,1982.0,ya
+Curaçao,Latin America and the Caribbean,1.5,2017.0,ya
+Aruba,Latin America and the Caribbean,1.5,,nunca
+New Caledonia,Oceania,1.5,,nunca
+Vanuatu,Oceania,1.5,,nunca
+New Zealand,Oceania,1.5,,nunca
+Nicaragua,Latin America and the Caribbean,1.5,,nunca
+Niger,Africa,1.5,,nunca
+Nigeria,Africa,1.5,,nunca
+Norway,Europe,1.5,2020.0,ya
+Micronesia (Fed. States of),Oceania,1.5,,nunca
+Pakistan,Asia,1.5,,nunca
+Panama,Latin America and the Caribbean,1.5,,nunca
+Papua New Guinea,Oceania,1.5,,nunca
+Paraguay,Latin America and the Caribbean,1.5,,nunca
+Peru,Latin America and the Caribbean,1.5,,nunca
+Philippines,Asia,1.5,,nunca
+Poland,Europe,1.5,1998.0,ya
+Portugal,Europe,1.5,1994.0,ya
+Guinea-Bissau,Africa,1.5,,nunca
+Timor-Leste,Asia,1.5,,nunca
+Puerto Rico,Latin America and the Caribbean,1.5,2013.0,ya
+Qatar,Asia,1.5,,nunca
+Réunion,Africa,1.5,,nunca
+Romania,Europe,1.5,1993.0,ya
+Russian Federation,Europe,1.5,1993.0,ya
+Rwanda,Africa,1.5,,nunca
+Saint Lucia,Latin America and the Caribbean,1.5,2013.0,ya
+Saint Vincent and the Grenadines,Latin America and the Caribbean,1.5,,nunca
+Sao Tome and Principe,Africa,1.5,,nunca
+Saudi Arabia,Asia,1.5,,nunca
+Senegal,Africa,1.5,,nunca
+Serbia,Europe,1.5,1995.0,ya
+Seychelles,Africa,1.5,,nunca
+Sierra Leone,Africa,1.5,,nunca
+Singapore,Asia,1.5,1986.0,ya
+Slovakia,Europe,1.5,1996.0,ya
+Viet Nam,Asia,1.5,,nunca
+Slovenia,Europe,1.5,1990.0,ya
+Somalia,Africa,1.5,,nunca
+South Africa,Africa,1.5,,nunca
+Zimbabwe,Africa,1.5,,nunca
+Spain,Europe,1.5,1987.0,ya
+South Sudan,Africa,1.5,,nunca
+Sudan,Africa,1.5,,nunca
+Western Sahara,Africa,1.5,,nunca
+Suriname,Latin America and the Caribbean,1.5,,nunca
+Eswatini,Africa,1.5,,nunca
+Sweden,Europe,1.5,2023.0,ya
+Switzerland,Europe,1.5,1994.0,ya
+Syrian Arab Republic,Asia,1.5,,nunca
+Tajikistan,Asia,1.5,,nunca
+Thailand,Asia,1.5,2014.0,ya
+Togo,Africa,1.5,,nunca
+Tonga,Oceania,1.5,,nunca
+Trinidad and Tobago,Latin America and the Caribbean,1.5,,nunca
+United Arab Emirates,Asia,1.5,2014.0,ya
+Tunisia,Africa,1.5,,nunca
+Türkiye,Asia,1.5,,nunca
+Turkmenistan,Asia,1.5,,nunca
+Uganda,Africa,1.5,,nunca
+Ukraine,Europe,1.5,1994.0,ya
+North Macedonia,Europe,1.5,2005.0,ya
+Egypt,Africa,1.5,,nunca
+United Kingdom,Europe,1.5,,nunca
+Jersey,Europe,1.5,1974.0,ya
+United Republic of Tanzania,Africa,1.5,,nunca
+United States of America,Northern America,1.5,,nunca
+Burkina Faso,Africa,1.5,,nunca
+Uruguay,Latin America and the Caribbean,1.5,2020.0,ya
+Uzbekistan,Asia,1.5,,nunca
+Venezuela (Bolivarian Republic of),Latin America and the Caribbean,1.5,,nunca
+Samoa,Oceania,1.5,,nunca
+Yemen,Asia,1.5,,nunca
+Zambia,Africa,1.5,,nunca

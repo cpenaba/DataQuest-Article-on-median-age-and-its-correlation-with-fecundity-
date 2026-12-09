@@ -1,0 +1,289 @@
+== 5.1 Dispersión de la edad mediana
+OK    SD M 1950: texto 4.62 | calculado 4.6166
+OK    SD M 2023: texto 9.44 | calculado 9.4420
+OK    SD M 2041: texto 10.24 | calculado 10.2370
+OK    SD M 2100: texto 7.76 | calculado 7.7621
+OK    pico SD M: texto 2041 | calculado 2041.0000
+OK    pico SD M ponderada: texto 2048 | calculado 2048.0000
+OK    SD pond pico valor: texto 10.1 | calculado 10.0965
+OK    pico IQR: texto 2038 | calculado 2038.0000
+OK    IQR valor: texto 19.0 | calculado 19.0082
+OK    pico P90-P10: texto 2040 | calculado 2040.0000
+OK    P90-P10 valor: texto 26.7 | calculado 26.7386
+OK    pico rango: texto 2069 | calculado 2069.0000
+OK    rango valor: texto 45.8 | calculado 45.8061
+OK    pico CV: texto 2002 | calculado 2002.0000
+OK    CV pico valor: texto 0.319 | calculado 0.3192
+OK    CV M 2100: texto 0.172 | calculado 0.1724
+OK    CV M 1950: texto 0.221 | calculado 0.2209
+OK    BB pico q05: texto 2038 | calculado 2038.0000
+OK    BB pico q95: texto 2043 | calculado 2043.0000
+OK    P(pico>2023): texto 1.0 | calculado 1.0000
+OK    P(sd2100<sd2023): texto 1.0 | calculado 1.0000
+OK    P(sd2100<sd1950): texto 0.0 | calculado 0.0000
+OK    boot clásico q05: texto 2038 | calculado 2038.0000
+OK    boot clásico q95: texto 2043 | calculado 2043.0000
+OK    LOO pico mín: texto 2040 | calculado 2040.0000
+OK    LOO pico máx: texto 2041 | calculado 2041.0000
+OK    GCC pico: texto 2041 | calculado 2041.0000
+OK    razón 2100/2023: texto 0.82 | calculado 0.8221
+OK    LOO razón mín: texto 0.8 | calculado 0.8018
+OK    LOO razón máx: texto 0.83 | calculado 0.8295
+== 5.2 Beta de la edad mediana
+OK    beta abs 1950-2023: texto 0.0027 | calculado 0.0027
+OK      IC inf: texto -0.0004 | calculado -0.0004
+OK      IC sup: texto 0.0059 | calculado 0.0059
+OK      P(b<0): texto 0.05 | calculado 0.0457
+OK    beta abs 1990-2023: texto 0.0073 | calculado 0.0073
+OK      IC inf: texto 0.0048 | calculado 0.0048
+OK      IC sup: texto 0.0099 | calculado 0.0099
+OK    beta rel 1950-2023: texto -0.0011 | calculado -0.0011
+OK      IC inf: texto -0.0037 | calculado -0.0037
+OK      IC sup: texto 0.0015 | calculado 0.0015
+OK    beta rel 1990-2023: texto 0.0005 | calculado 0.0005
+OK    beta abs pond 1950-2023: texto 0.0014 | calculado 0.0014
+OK      IC inf: texto -0.0013 | calculado -0.0013
+OK      IC sup: texto 0.004 | calculado 0.0040
+OK    beta abs 2023-2100: texto -0.0044 | calculado -0.0044
+OK    beta rel 2023-2100: texto -0.0072 | calculado -0.0072
+OK    ventanas absoluta: primer inicio convergencia: texto 2030 | calculado 2030.0000
+OK    ventanas absoluta: último inicio convergencia: texto 2075 | calculado 2075.0000
+OK    ventanas absoluta: n convergencia: texto 46 | calculado 46.0000
+OK    ventanas absoluta: n divergencia: texto 59 | calculado 59.0000
+OK    ventanas absoluta: ninguna convergencia que termine <=2023: texto 0 | calculado 0.0000
+OK    ventanas relativa: primer inicio convergencia: texto 2009 | calculado 2009.0000
+OK    ventanas relativa: último inicio convergencia: texto 2075 | calculado 2075.0000
+OK    ventanas relativa: n convergencia: texto 67 | calculado 67.0000
+OK    ventanas relativa: n divergencia: texto 7 | calculado 7.0000
+OK    ventanas relativa: ninguna convergencia que termine <=2023: texto 0 | calculado 0.0000
+OK    divergencia abs: primer inicio: texto 1951 | calculado 1951.0000
+OK    divergencia abs: último inicio: texto 2019 | calculado 2019.0000
+OK    divergencia rel: primer inicio: texto 1979 | calculado 1979.0000
+OK    divergencia rel: último inicio: texto 1985 | calculado 1985.0000
+== 5.3 Regiones
+OK    eta2 región 1950: texto 0.54 | calculado 0.5358
+OK    eta2 subregión 1950: texto 0.74 | calculado 0.7445
+OK    eta2 región 2023: texto 0.61 | calculado 0.6143
+OK    eta2 subregión 2023: texto 0.75 | calculado 0.7520
+OK    eta2 región 2060: texto 0.51 | calculado 0.5137
+OK    eta2 subregión 2060: texto 0.68 | calculado 0.6829
+OK    eta2 región 2100: texto 0.44 | calculado 0.4388
+OK    eta2 subregión 2100: texto 0.62 | calculado 0.6190
+OK    SD dentro Europe 2023: texto 3.05 | calculado 3.0508
+OK    SD dentro Asia 2023: texto 7.16 | calculado 7.1645
+OK    SD dentro Africa 2023: texto 5.54 | calculado 5.5361
+OK    SD dentro Latin America and the Caribbean 2023: texto 6.76 | calculado 6.7555
+OK    SD dentro Oceania 2023: texto 6.99 | calculado 6.9943
+OK    SD dentro Asia 2060: texto 9.45 | calculado 9.4514
+OK    SD dentro Africa 2060: texto 6.7 | calculado 6.7031
+OK    SD dentro Asia 2100: texto 7.91 | calculado 7.9125
+OK    SD dentro Africa 2100: texto 5.65 | calculado 5.6478
+OK    SD Europa 1950..2100 cerca de 3 (máx): texto 3.17 | calculado 3.1690
+== 5.4 Fecundidad y ritmo
+OK    Spearman M-TFR 1950: texto -0.78 | calculado -0.7841
+OK    Spearman M-TFR 1990: texto -0.94 | calculado -0.9421
+OK    Spearman M-TFR 2023: texto -0.91 | calculado -0.9069
+OK    Spearman M-TFR 2060: texto -0.94 | calculado -0.9430
+OK    Spearman M-TFR 2100: texto -0.87 | calculado -0.8678
+OK    Spearman cambio M vs cambio TFR 1990-2023: texto 0.27 | calculado 0.2693
+OK    Spearman cambio M 1990-2023 vs TFR 1990: texto -0.61 | calculado -0.6111
+OK    Spearman cambio M 2023-2060 vs cambio TFR 1990-2023: texto -0.44 | calculado -0.4369
+OK    Spearman cambio M 2023-2060 vs cambio TFR 1950-2023: texto -0.59 | calculado -0.5862
+OK    Spearman año TFR<2,1 vs año M>=30: texto 0.96 | calculado 0.9629
+OK    n con ambos años (TFR<2,1 y M>=30): texto 187 | calculado 187.0000
+OK    (año M>=30) - (año TFR<2,1): p50, años: texto 0 | calculado 0.0000
+OK    (año M>=30) - (año TFR<2,1): p10, años: texto -18 | calculado -18.0000
+OK    (año M>=30) - (año TFR<2,1): p90, años: texto 15 | calculado 15.0000
+OK    N inician <30: texto 188 | calculado 188.0000
+OK    N inician <30 y llegan a 40 antes de 2100: texto 126 | calculado 126.0000
+OK    N inician <30 y no llegan a 40: texto 62 | calculado 62.0000
+OK    tau mediana: texto 32 | calculado 32.0000
+OK    tau q25: texto 25 | calculado 25.0000
+OK    tau q75: texto 40.75 | calculado 40.7500
+OK    tau min: texto 13 | calculado 13.0000
+OK    tau max: texto 61 | calculado 61.0000
+OK    Spearman tau vs año en que llegan a 30: texto -0.01 | calculado -0.0147
+OK    nacimientos 1950 (M): texto 91.8 | calculado 91.8239
+OK    pico nacimientos (M): texto 146.1 | calculado 146.0549
+OK    año del pico: texto 2012 | calculado 2012.0000
+OK    nacimientos 2023 (M): texto 132.1 | calculado 132.1103
+OK    2023 vs 2013 (%): texto 8.9 | calculado 8.8988
+OK    n ubicaciones: texto 236 | calculado 236.0000
+OK    ubicaciones con 2023<2013: texto 155 | calculado 155.0000
+OK    ubicaciones con máximo antes de 2000: texto 133 | calculado 133.0000
+== 5.5 Longevidad
+OK    SD LEx 1950: texto 11.7 | calculado 11.7012
+OK    SD LEx 2023: texto 7.08 | calculado 7.0849
+OK    SD LEx 2100: texto 6.59 | calculado 6.5891
+OK    SD LE65 1950: texto 1.44 | calculado 1.4444
+OK    SD LE65 2023: texto 2.84 | calculado 2.8396
+OK    SD LE65 2100: texto 4.23 | calculado 4.2255
+OK    SD LE80 1950: texto 0.71 | calculado 0.7111
+OK    SD LE80 2023: texto 1.6 | calculado 1.5995
+OK    SD LE80 2100: texto 2.6 | calculado 2.5993
+OK    CV LEx 1950: texto 0.242 | calculado 0.2417
+OK    CV LEx 2023: texto 0.096 | calculado 0.0963
+OK    CV LEx 2100: texto 0.078 | calculado 0.0781
+OK    CV LE65 1950: texto 0.127 | calculado 0.1269
+OK    CV LE65 2023: texto 0.171 | calculado 0.1707
+OK    CV LE65 2100: texto 0.187 | calculado 0.1871
+OK    CV LE80 1950: texto 0.145 | calculado 0.1445
+OK    CV LE80 2023: texto 0.212 | calculado 0.2122
+OK    CV LE80 2100: texto 0.237 | calculado 0.2365
+OK    P(sd2023<sd1950) e0: texto 1.0 | calculado 1.0000
+OK    P(sd2023<sd1950) e65: texto 0.0 | calculado 0.0000
+OK    P(sd2023<sd1950) e80: texto 0.0 | calculado 0.0000
+OK    P(sd2100<sd2023) e65: texto 0.0 | calculado 0.0000
+OK    P(sd2100<sd2023) e80: texto 0.0 | calculado 0.0000
+OK    beta e65 abs 2023-2100: texto 0.0052 | calculado 0.0052
+OK      IC inf: texto 0.0043 | calculado 0.0043
+OK      IC sup: texto 0.0061 | calculado 0.0061
+OK    beta e0 abs 2023-2100: texto -0.0012 | calculado -0.0012
+== 5.6 Persistencia
+OK    Spearman MedianAgePop 1990-2023: texto 0.92 | calculado 0.9216
+OK    Spearman MedianAgePop 1950-2023: texto 0.56 | calculado 0.5590
+OK    Spearman MedianAgePop 2023-2060: texto 0.92 | calculado 0.9161
+OK    Spearman MedianAgePop 2023-2100: texto 0.82 | calculado 0.8177
+OK    Spearman LE65 2023-2060: texto 0.98 | calculado 0.9823
+OK    Spearman LE65 2023-2100: texto 0.97 | calculado 0.9686
+OK    Spearman LE65 1950-2023: texto 0.51 | calculado 0.5118
+OK    Spearman LE65 1990-2023: texto 0.87 | calculado 0.8708
+== 5.7 Grupos
+OK    silueta K=3: texto 0.457 | calculado 0.4574
+OK    silueta K=4: texto 0.41 | calculado 0.4103
+OK    silueta K=5: texto 0.374 | calculado 0.3737
+OK    silueta K=6: texto 0.376 | calculado 0.3761
+OK    K elegido: texto 3 | calculado 3.0000
+OK    ARI: texto 0.93 | calculado 0.9281
+OK    n grupo 1: texto 86 | calculado 86.0000
+OK    n grupo 2: texto 47 | calculado 47.0000
+OK    n grupo 3: texto 67 | calculado 67.0000
+OK    eta2_H TFR: texto 0.74 | calculado 0.7357
+OK    eta2_H LE65: texto 0.55 | calculado 0.5537
+OK    eta2_H CNMR: texto 0.13 | calculado 0.1278
+OK    eta2_H MedianAgePop: texto 0.81 | calculado 0.8127
+OK    todas p<0.001: texto 0.0005 | calculado 0.0000
+== 5.8 Índice y suficiencia
+OK    var. explicada 2023: texto 0.68 | calculado 0.6818
+OK    var. explicada 2060: texto 0.81 | calculado 0.8132
+OK    carga MedianAgePop 2023: texto 0.6 | calculado 0.5958
+OK    carga TFR 2023: texto 0.55 | calculado 0.5510
+OK    carga LE65 2023: texto 0.52 | calculado 0.5216
+OK    carga CDR 2023: texto 0.26 | calculado 0.2633
+OK    rho M-índice 2023: texto 0.986 | calculado 0.9860
+OK    rho M-índice 2060: texto 0.988 | calculado 0.9881
+OK    R2 2023: texto 0.968 | calculado 0.9683
+OK    R2 2060: texto 0.983 | calculado 0.9826
+OK    sin M 2023: texto 0.956 | calculado 0.9564
+OK    sin M 2060: texto 0.977 | calculado 0.9766
+OK    desplaz medio 2023: texto 7.7 | calculado 7.6600
+OK    % >10 2023: texto 32 | calculado 32.0000
+OK    desplaz máx 2023: texto 28 | calculado 28.0000
+OK    desplaz pond. 2023: texto 1.4 | calculado 1.3600
+OK    desplaz pesos iguales 2023: texto 5.6 | calculado 5.6200
+OK    desplaz sin M 2023: texto 6.1 | calculado 6.1300
+OK    desplazamiento Aruba: texto 28 | calculado 28.0000
+OK    desplazamiento Western Sahara: texto 27 | calculado 27.0000
+OK    desplazamiento Singapore: texto -23 | calculado -23.0000
+OK    desplazamiento Uzbekistan: texto 22 | calculado 22.0000
+OK    Spearman M-e65 2023: texto 0.82 | calculado 0.8199
+OK    Spearman M-e65 2060: texto 0.78 | calculado 0.7848
+OK    M 2023 vs cambio M: texto -0.14 | calculado -0.1430
+OK    e65 2023 vs cambio e65: texto 0.69 | calculado 0.6897
+OK    mismo M=27: mejor=El Salvador, peor=Uzbekistan: texto 1 | calculado 1.0000
+OK    mismo M=34: mejor=Costa Rica, peor=Seychelles: texto 1 | calculado 1.0000
+OK    mismo M=32: mejor=Argentina, peor=Western Sahara: texto 1 | calculado 1.0000
+== 5.9-5.11 Bloque bayesiano (cap1-cap4)
+OK    TFR abs 1950-90 beta: texto -0.0039 | calculado -0.0039
+OK    TFR abs 1950-90 P(b<0): texto 0.996 | calculado 0.9960
+OK    TFR rel 1950-90 beta: texto 0.0023 | calculado 0.0023
+OK    TFR rel 1950-90 P(b<0): texto 0.08 | calculado 0.0789
+OK    TFR rel 1950-90 tau=.001: texto 0.22 | calculado 0.2218
+OK    TFR rel 1990-2023 beta: texto -0.0063 | calculado -0.0063
+OK    TFR abs 1990-2023 beta: texto -0.0133 | calculado -0.0133
+OK    TFR abs 2023-2100 beta: texto -0.0109 | calculado -0.0109
+OK    TFR rel 2023-2100 beta: texto -0.0097 | calculado -0.0097
+OK    pico SD TFR abs: texto 1978 | calculado 1978.0000
+OK    pico SD TFR abs IC sup: texto 1981 | calculado 1981.0000
+OK    pico SD log TFR: texto 1998 | calculado 1998.0000
+OK    pico SD log TFR IC inf: texto 1983 | calculado 1983.0000
+OK    pico SD log TFR IC sup: texto 2001 | calculado 2001.0000
+OK    P(sd2023<sd1990) log: texto 0.96 | calculado 0.9645
+OK    P(sd2023<sd1950) log: texto 0.0 | calculado 0.0000
+OK    SD TFR 1950: texto 1.61 | calculado 1.6119
+OK    SD TFR 1990: texto 1.89 | calculado 1.8879
+OK    mediana primer año <2,1 Europe: texto 1973 | calculado 1973.0000
+OK    mediana primer año <2,1 Asia: texto 2014 | calculado 2014.0000
+OK    mediana primer año <2,1 Latin America and the Caribbean: texto 2015.5 | calculado 2015.5000
+OK    mediana primer año <2,1 Oceania: texto 2054.5 | calculado 2054.5000
+OK    mediana primer año <2,1 Africa: texto 2077 | calculado 2077.0000
+OK    ya cruzaron: texto 106 | calculado 106.0000
+OK    cruzan en proyección: texto 81 | calculado 81.0000
+OK    nunca: texto 13 | calculado 13.0000
+OK    CRPS base 20y: texto 0.298 | calculado 0.2980
+OK    CRPS rw_deriva 20y: texto 0.427 | calculado 0.4270
+OK    CRPS rw0 20y: texto 0.603 | calculado 0.6030
+OK    CRPS global 20y: texto 0.314 | calculado 0.3140
+OK    CRPS global_momento 20y: texto 0.335 | calculado 0.3350
+OK    CRPS regional 20y: texto 0.307 | calculado 0.3070
+OK    cob80 base 5y: texto 0.86 | calculado 0.8610
+OK    cob80 base 10y: texto 0.85 | calculado 0.8550
+OK    cob80 base 20y: texto 0.89 | calculado 0.8900
+OK    cob80 base 30y: texto 0.81 | calculado 0.8050
+OK    sesgo base 5y: texto 0.04 | calculado 0.0360
+OK    sesgo base 10y: texto 0.07 | calculado 0.0660
+OK    sesgo base 20y: texto 0.08 | calculado 0.0800
+OK    sesgo base 30y: texto 0.32 | calculado 0.3220
+OK    sesgo rw_deriva 20y: texto 0.01 | calculado 0.0100
+OK    cob80 rw_deriva 20y: texto 0.64 | calculado 0.6400
+OK    todas las variantes bayesianas ganan a ambos RW en CRPS y MAE en todos los horizontes: texto 1 | calculado 1.0000
+OK    cobertura 90% bayes_base mundo (aciertos): texto 9 | calculado 9.0000
+OK    cobertura 90% bayes_base mundo (total): texto 13 | calculado 13.0000
+OK    cobertura 90% rw_deriva mundo (aciertos): texto 11 | calculado 11.0000
+OK    cobertura 90% rw_deriva mundo (total): texto 13 | calculado 13.0000
+OK    cobertura 90% bayes_base region (aciertos): texto 66 | calculado 66.0000
+OK    cobertura 90% bayes_base region (total): texto 78 | calculado 78.0000
+OK    cobertura 90% bayes_global_momento mundo (aciertos): texto 10 | calculado 10.0000
+OK    cobertura 90% bayes_global_momento mundo (total): texto 13 | calculado 13.0000
+OK    cobertura 90% bayes_global_momento region (aciertos): texto 69 | calculado 69.0000
+OK    cobertura 90% bayes_global_momento region (total): texto 78 | calculado 78.0000
+OK    2013->2023 mundo obs: texto 2.09 | calculado 2.0882
+OK    2013->2023 mundo mediana base: texto 2.33 | calculado 2.3337
+OK    2013->2023 mundo mediana regional: texto 2.4 | calculado 2.3997
+OK    mundo 2098 mediana modelo base: texto 1.71 | calculado 1.7115
+OK    mundo 2098 ONU (pesos 2023): texto 1.67 | calculado 1.6680
+OK    PIT mundo base: texto 0.38 | calculado 0.3800
+OK    mundo 2098 global_momento: texto 2.32 | calculado 2.3174
+OK    PIT global_momento: texto 0.02 | calculado 0.0160
+OK    ONU dentro 80% todos los años (base): texto 1.0 | calculado 1.0000
+OK    países con ONU dentro del 80% en 2098: texto 198 | calculado 198.0000
+OK    Central African Republic ONU: texto 2.05 | calculado 2.0470
+OK    Central African Republic mediana: texto 4.02 | calculado 4.0222
+OK    Mongolia ONU: texto 1.8 | calculado 1.7988
+OK    Mongolia mediana: texto 1.23 | calculado 1.2304
+OK    TFR>=2,1: ONU 2098: texto 1.91 | calculado 1.9115
+OK    TFR>=2,1: modelo 2098: texto 2.04 | calculado 2.0422
+OK    piso pooled: texto 1.67 | calculado 1.6720
+OK      q10: texto 1.5 | calculado 1.5028
+OK      q90: texto 1.82 | calculado 1.8245
+OK    piso Eastern Asia: texto 1.14 | calculado 1.1398
+OK    piso Southern Europe: texto 1.42 | calculado 1.4247
+OK    piso South America: texto 1.71 | calculado 1.7130
+OK    piso Western Asia: texto 1.66 | calculado 1.6639
+OK    frac piso Middle Africa: texto 0.2 | calculado 0.1960
+OK    frac piso Central Asia: texto 0.41 | calculado 0.4130
+OK    mig CRPS t4 5y: texto 3.18 | calculado 3.1780
+OK    mig CRPS normal 5y: texto 3.32 | calculado 3.3200
+OK    mig CRPS t4 20y: texto 3.65 | calculado 3.6480
+OK    mig CRPS normal 20y: texto 3.99 | calculado 3.9900
+OK    t4 mejor que normal en todos los horizontes: texto 1 | calculado 1.0000
+OK    t4 mejor de los cuatro salvo h=15: texto 1 | calculado 1.0000
+OK    h=15: media_pais: texto 4.4 | calculado 4.4000
+OK    h=15: t4: texto 4.44 | calculado 4.4420
+== Diagnóstico y pesos del mundo
+OK    R-hat máximo cap2 <= 1.024: texto 1.024 | calculado 1.0243
+OK    ONU 2098 con pesos 2098: texto 1.8 | calculado 1.8037
+OK    ONU 2098 con pesos 2023: texto 1.67 | calculado 1.6680
+OK    fila World UN 2098: texto 1.85 | calculado 1.8454
+
+277 comprobaciones, 0 fallas
