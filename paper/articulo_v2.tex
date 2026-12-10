@@ -125,12 +125,16 @@ region. A small number of North American territories point to a parent identifie
 itself a row of the file, and are labelled manually.
 
 \subsection{Validation of the accounting identities}
-Because every downstream conclusion rests on the cleaned base, the pipeline halts if any of the
-following checks fails beyond a numerical tolerance: (i) the sum of country populations equals
-the world population in every year; (ii) births minus deaths equals natural change; (iii)
-natural change plus net migration equals total population change; (iv) life expectancy at
-birth for both sexes lies between the male and the female values; (v) there are no duplicated
-location--year pairs and every location has all 151 years. Missing values are read explicitly
+Because every downstream conclusion rests on the cleaned base, the pipeline verifies the following
+checks: (i) the sum of country populations equals the world population in every year (maximum relative
+discrepancy $4\times10^{-9}$); (ii) births minus deaths equals natural change (maximum absolute
+discrepancy below $10^{-11}$ thousand); (iii) natural change plus net migration approximates total
+population change, with a maximum absolute discrepancy of 4.9 thousand persons (Ukraine, 1989; only ten
+country--years exceed one thousand), which we attribute to the rounding and reconciliation of the
+source and treat as a tolerance rather than an error; (iv) life expectancy at birth for both sexes
+usually lies between the male and the female values, but this is not enforced: it fails in 181
+country--years (maximum excess 2.1 years, Pakistan 1959--1963), which are flagged and retained;
+(v) there are no duplicated location--year pairs and every location has all 151 years. Missing values are read explicitly
 so that the ISO code of Namibia (``NA'') is not mistaken for a missing value. Records that are
 extreme but internally consistent (for example, abrupt jumps in life expectancy caused by
 documented events) are flagged rather than deleted.
